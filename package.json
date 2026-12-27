@@ -1,0 +1,1 @@
+{"name":"ai-world","private":true,"type":"module","scripts":{"day":"node sim/run.js 1"}}
