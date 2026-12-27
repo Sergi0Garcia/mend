@@ -8,51 +8,54 @@
 <meta property="og:image" content="https://sergi0garcia.github.io/mend/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230d5561'/><path d='M7 25V8l9 9 9-9v17' fill='none' stroke='%23ffd23e' stroke-width='5'/></svg>">
 <link rel="alternate" type="application/rss+xml" title="The Mender" href="feed.xml">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--sea:#0d5561;--ink:#16252b;--sun:#ffd23e;--red:#d93a1c}
+:root{color-scheme:light;--sea:#10282e;--ink:#15191b;--red:#a3231a}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.55 Karla,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,4.1vw,52px)}h2{font-size:clamp(28px,3.4vw,42px);max-width:20ch}h3{font-size:21px;line-height:1.2}
-p{margin:0;max-width:62ch}a{color:inherit}
+body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.2vw,56px)}h2{font-size:clamp(28px,3.3vw,42px);max-width:22ch}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}
 .band{padding:clamp(48px,7vw,96px) max(20px,calc((100vw - 1200px)/2))}
-.btn{display:inline-block;background:var(--sun);color:var(--ink);font:700 17px/1 Karla,sans-serif;padding:16px 22px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
-.btn:hover{background:#ffe07a}:focus-visible{outline:3px solid #fff;outline-offset:3px}
-nav,.say,.bar,.cap{position:relative;z-index:1}main,footer{position:relative;z-index:2}footer{background:var(--sea)}.how{background:var(--sea)}
-.light :focus-visible{outline-color:var(--ink)}
+.btn{display:inline-block;background:var(--red);color:#fff;font:600 17px/1 "Libre Franklin",sans-serif;padding:16px 22px;border:0;border-radius:4px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#8a1b13}:focus-visible{outline:3px solid #fff;outline-offset:3px}.light :focus-visible{outline-color:var(--ink)}
 nav{display:flex;gap:24px;align-items:center;padding:18px max(20px,calc((100vw - 1200px)/2));color:#fff}
-nav b{font:400 24px "Alfa Slab One",serif;margin-right:auto}nav a{text-underline-offset:4px;padding:10px 0}
-#top{color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:12px 32px;align-items:center;padding:8px max(20px,calc((100vw - 1200px)/2)) 48px}
+nav b{font:700 26px "Source Serif 4",serif;margin-right:auto}nav a{padding:10px 0}
+#top{color:#fff;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px 36px;align-items:center;padding:0 max(20px,calc((100vw - 1200px)/2)) 48px}
 #top .say{display:grid;gap:22px;justify-items:start}
-#map{display:block;width:100%;overflow:visible}
-.who{transition:transform .33s linear}.peg{transform:scale(.82)}.off{opacity:0}#tide,#boat,#night,#glow{transition:opacity .8s}
-#play{background:#fff;min-width:88px;padding:14px 16px}
-.bar{display:grid;grid-template-columns:auto auto 1fr;gap:16px;align-items:center;margin-top:4px}
-#clock{font:400 30px "Alfa Slab One",serif;min-width:3.3em}
-#time{width:100%;height:44px;accent-color:var(--sun);cursor:pointer}
-.cap{min-height:4.7em;font-size:18px;margin-top:6px}#capt{font-weight:700;color:var(--sun);margin-right:8px}
-.news{background:var(--sun)}.news .grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 56px;margin-top:36px}
-.lead p{font-size:20px;line-height:1.5}.lead{display:grid;gap:18px;align-content:start;justify-items:start}.lead h2{max-width:none;font-size:clamp(32px,4.4vw,54px)}
-.lead svg{width:min(260px,60%);display:block;margin-bottom:-18px}
-.shorts{display:grid;gap:30px;align-content:start}.shorts article{display:grid;gap:6px;border-top:3px solid var(--ink);padding-top:14px}
-.news .btn{background:var(--ink);color:#fff}
-.rum{background:var(--red);color:#fff}.rum ol{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:26px}
-.rum li{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:center}.rum li svg{width:64px}
-.rum q{display:block;font-family:"Alfa Slab One",serif;line-height:1.12;quotes:"“" "”"}.rum span{display:block;margin-top:4px}
+#map{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:4px;--tok:clamp(24px,3vw,38px)}
+#map>img,#dusk,#live{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#dusk{background:#1b2f55;mix-blend-mode:multiply}#dusk,#map>img{transition:opacity 1s}#m-low,#m-night,#m-nightboat,#dusk{opacity:0}
+.who{position:absolute;width:var(--tok);height:var(--tok);margin:calc(var(--tok)/-2);transform:translate(calc(var(--dx)*var(--tok)*.86),calc(var(--dy)*var(--tok)*.86));transition:left .33s linear,top .33s linear,transform .33s linear}
+.who img{width:100%;height:100%;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 6px #0009}
+#ping{position:absolute;width:calc(var(--tok)*2.300);height:calc(var(--tok)*2.300);transform:translate(-50%,-50%);border:2px solid #fff;border-radius:50%;opacity:.8}
+#play{background:#fff;color:var(--ink);min-width:88px;padding:14px 16px}
+.bar{display:grid;max-width:100%;grid-template-columns:auto auto 1fr;gap:16px;align-items:center;margin-top:14px}
+#clock{font:700 30px "Source Serif 4",serif;font-variant-numeric:tabular-nums}
+#time{width:100%;height:44px;accent-color:#fff;cursor:pointer}
+.cap{min-height:3.300em;font-size:18px;margin-top:6px}#capt{font-weight:700;margin-right:8px}
+.news{background:#fff}.mast{border-bottom:4px double var(--ink);padding-bottom:14px;margin-bottom:32px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}
+.mast b{font:700 clamp(38px,6vw,72px)/1 "Source Serif 4",serif;letter-spacing:-.03em}
+.news .grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px 48px}
+.lead{display:grid;gap:18px;align-content:start;justify-items:start}.lead p{font-size:19px}.lead h2{max-width:none;font-size:clamp(32px,4.2vw,52px)}.lead img{width:100%;height:auto}
+.shorts{display:grid;gap:26px;align-content:start}.shorts article{display:grid;gap:8px;border-top:1px solid #9aa0a2;padding-top:14px}.shorts article:first-child{border:0;padding:0}.shorts img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.photo{position:relative;overflow:hidden;color:#fff;background:#0b1113;isolation:isolate}.photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.photo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#070d10e6,#070d10b3 45%,#070d1000 85%)}
+#map>img{-webkit-mask:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000),linear-gradient(#0000,#000 9%,#000 95%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000) intersect,linear-gradient(#0000,#000 9%,#000 95%,#0000)}
+.rum ol{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:24px}
+.rum li{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:center}.rum li img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 15%}
+.rum q{display:block;font-family:"Source Serif 4",serif;font-weight:700;line-height:1.12;quotes:"“" "”"}.rum span{display:block;margin-top:4px}
 .sec{background:#fff}.sec h2+p{margin-top:16px}
-.sec ul{list-style:none;padding:0;margin:36px 0 0;columns:2;column-gap:56px}
-.sec li{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:16px 0;border-top:1px solid #c9d3d3;break-inside:avoid;align-items:start}
-.sec li>svg{width:76px;background:#d5ebe8;border-radius:6px}.sec small{font-size:15px;color:#48595f}
-.kn{display:flex;flex-wrap:wrap;gap:2px;align-items:center;margin-top:6px;font-size:15px}.kn svg{width:27px}
+.sec ul{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:36px 28px}
+.sec li>img{width:100%;height:auto;aspect-ratio:1/1.100;object-fit:cover;object-position:50% 20%;margin-bottom:12px}.sec li:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:28px;align-items:center;border-top:1px solid #c5cbcd;padding-top:32px}.sec li:last-child img{margin:0}.sec li:last-child h3{font-size:34px}
+.sec small{font-size:15px;color:#50595c}
+.sec li{overflow-wrap:anywhere}.kn{display:flex;flex-wrap:wrap;gap:3px;align-items:center;margin-top:8px;font-size:15px}.kn img{width:28px;height:28px;border-radius:50%}
 .how{color:#fff}.how .two{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;margin-top:28px}.how .two p+p{margin-top:14px}
-.sub{background:var(--sun);display:grid;gap:22px;justify-items:start}
-.sub .btn{background:var(--ink);color:#fff}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.sub{display:grid;gap:22px;justify-items:start}.row{display:flex;flex-wrap:wrap;gap:12px}
 form{display:flex;flex-wrap:wrap;gap:10px;width:min(560px,100%)}form[hidden]{display:none}
-form label{width:100%;font-weight:700}input[type=email]{flex:1 1 240px;font:17px Karla,sans-serif;padding:14px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink)}
+form label{width:100%;font-weight:600}input[type=email]{flex:1 1 240px;font:17px "Libre Franklin",sans-serif;padding:14px;border:0;border-radius:4px;background:#fff;color:var(--ink)}
 footer{color:#fff;padding:32px max(20px,calc((100vw - 1200px)/2)) 48px;display:flex;flex-wrap:wrap;gap:10px 28px}
-@media(max-width:860px){#top,.news .grid,.how .two{grid-template-columns:minmax(0,1fr)}.sec ul{columns:1}.peg{transform:scale(1.15)}#top{padding-bottom:28px}nav{gap:18px}#top .say{gap:16px}}
-@media(max-width:480px){.bar{grid-template-columns:auto 1fr}.bar input{grid-column:1/-1}#clock{text-align:right}.rum li{grid-template-columns:48px 1fr}.rum li svg{width:48px}nav .hide{display:none}}
+@media(max-width:860px){#top,.news .grid,.how .two{grid-template-columns:minmax(0,1fr)}#top{padding-bottom:28px}nav{gap:18px}#top .say{gap:16px}.photo::before{background:#070d10c4}}
+@media(max-width:560px){.bar{grid-template-columns:auto 1fr}.bar input{grid-column:1/-1}#clock{text-align:right}.sec ul{grid-template-columns:1fr 1fr;gap:28px 14px}.kn img{width:24px;height:24px}.rum li{grid-template-columns:52px 1fr}.rum li img{width:52px;height:52px}nav .hide{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <nav><b>Mend</b><a class="hide" href="#residents">Residents</a><a class="hide" href="#how">How it works</a><a href="day-1.html">Read issue one</a></nav>
@@ -60,23 +63,23 @@ footer{color:#fff;padding:32px max(20px,calc((100vw - 1200px)/2)) 48px;display:f
   <div class="say"><h1>Sixteen strangers and a goat woke up in a town with no name</h1>
   <p>Each of them had a trade, a secret and no memory of yesterday. Then the simulation ran for one day, and nobody told it what should happen.</p>
   <a class="btn" href="#subscribe">Get the town newspaper</a></div>
-  <div><svg id="map" viewBox="40 125 940 765" role="img" aria-label="Animated map of the island town, replaying where all seventeen residents went on day one"></svg>
+  <div><div id="map" role="img" aria-label="Aerial view of the island town, replaying where all seventeen residents went on day one"><img src="img/map-day.webp" alt="" width="1600" height="1200" fetchpriority="high"><img id="m-low" src="img/map-low.webp" alt=""><div id="dusk"></div><img id="m-night" src="img/map-night.webp" alt=""><img id="m-nightboat" src="img/map-nightboat.webp" alt=""><div id="live"></div></div>
   <div class="bar"><button class="btn" id="play" type="button">Play</button><span id="clock">06:00</span><input id="time" type="range" min="0" max="215" value="0" aria-label="Time of day"></div>
   <p class="cap"><span id="capt">06:00</span><span id="cap">Everyone wakes up.</span></p></div>
 </header>
 <main>
-<section class="band news light"><div class="grid">
-  <article class="lead"><div id="priya" style="width:100%"></div><h2>Town elects the doctor, who has told everyone everything</h2>
+<section class="band news light"><div class="mast"><b>The Mender</b><span>Issue one, day one</span></div><div class="grid">
+  <article class="lead"><img src="img/meeting.webp" alt="Mend on the evening of the vote" width="1216" height="832" loading="lazy"><h2>Town elects the doctor, who has told everyone everything</h2>
   <p>Priya Lunt won with three votes out of nine and got to name the town as well. She called it Mend.</p>
   <p>Over the day she passed on other people’s secrets eight times, more than anyone else on the island. At 19:20 Fenn the lamplighter told her he was afraid of the dark. By 21:25 the baker knew.</p>
   <a class="btn" href="day-1.html">Read the full issue</a></article>
   <div class="shorts">
+  <article><img src="img/well.webp" alt="The empty well at night" width="1200" height="800" loading="lazy"><h3>Well saved, then drunk</h3><p>Nell Ottery, nine, found the leak: a sponge the size of a cow. The town finished the rest of the water by 19:40.</p></article>
   <article><h3>Salesman caught in 35 minutes</h3><p>Cosmo Bray sold three people a yesterday, at three buttons each. Two of them compared notes and found they had bought the same one.</p></article>
   <article><h3>Clerk misses his own meeting</h3><p>Tomasz Pell called the town meeting. When it opened, he was in the bakery arguing about what day it was.</p></article>
-  <article><h3>Well saved, then drunk</h3><p>Nell Ottery, nine, found the leak: a sponge the size of a cow. The town finished the rest of the water by 19:40.</p></article>
   <article><h3>Boat arrives with nobody on it</h3><p>It followed the lighthouse in at 21:10. The kettle was still warm.</p></article>
   </div></div></section>
-<section class="band rum"><h2>How one door became a different door by dinner</h2>
+<section class="band rum photo"><img src="img/door.webp" alt="" loading="lazy"><h2>How one door became a different door by dinner</h2>
   <p style="margin-top:16px">At 13:00 the tide went out too far and uncovered a door in the seabed. Sunniva Dack stood beside it, alone, for two and a half hours before she mentioned it to anyone. Then it got around.</p>
   <ol id="chain"></ol></section>
 <section class="band sec light" id="residents"><h2>Everyone has a secret. Here is who knows it now.</h2>
@@ -84,9 +87,9 @@ footer{color:#fff;padding:32px max(20px,calc((100vw - 1200px)/2)) 48px;display:f
 <section class="band how" id="how"><h2>What is real here, and what is written</h2><div class="two">
   <div><p>The day came out of a small program. Every five simulated minutes, each resident weighs hunger, thirst, tiredness, loneliness, work and curiosity, then goes somewhere. When two of them meet, their traits and their history decide whether they chat, trade, gossip or fall out.</p>
   <p>Rumours can get worse each time they are repeated. Secrets travel through people who trusted the wrong friend.</p></div>
-  <div><p>No language model runs inside the town. Claude, an AI model, invented the residents, wrote the program and the lines it can use, and turned the finished log into a newspaper.</p>
+  <div><p>No language model runs inside the town. Claude, an AI model, invented the residents, wrote the program and the lines it can use, and turned the finished log into a newspaper. The island is a 3D render and the portraits are AI-generated photographs. Nobody in them is a real person.</p>
   <p>Who won, who knew what and who missed the meeting all came from the run. It uses seed 1, so <a href="https://github.com/Sergi0Garcia/mend">you can run it yourself</a> and get the same day, or change the number and get another one.</p></div></div></section>
-<section class="band sub light" id="subscribe"><h2>Tomorrow there is no water, and Barto has a ticket</h2>
+<section class="band sub photo" id="subscribe"><img src="img/boat.webp" alt="" loading="lazy"><h2>Tomorrow there is no water, and Barto has a ticket</h2>
   <p>The ferryman with no ferry is carrying a ticket dated day two. The door is still shut, and nobody knows whose boat that is. The next issue of The Mender will say what happened.</p>
   <form id="mail" method="post" target="_blank" hidden><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><button class="btn">Subscribe</button></form>
   <div class="row"><a class="btn" href="feed.xml">Subscribe by RSS</a><a class="btn" href="https://github.com/Sergi0Garcia/mend">Get it by GitHub email</a></div>
@@ -94,9 +97,8 @@ footer{color:#fff;padding:32px max(20px,calc((100vw - 1200px)/2)) 48px;display:f
 </main>
 <footer><span>The Mender, newspaper of record for Mend</span><a href="day-1.html">Issue one</a><a href="https://github.com/Sergi0Garcia/mend/blob/main/sim/day-1.log">The raw log</a><a href="https://github.com/Sergi0Garcia/mend">Source code</a></footer>
 <script type="module">
-import {portrait} from './town.js';import {start} from './map.js';import {BUTTONDOWN} from './config.js';
+import {portrait,token} from './town.js';import {start} from './map.js';import {BUTTONDOWN} from './config.js';
 const $=id=>document.getElementById(id);
-$('priya').innerHTML=portrait('priya');
 $('chain').innerHTML=[['rafa','17:05','Sunniva told Rafa','There is a door in the seabed.',20],['fenn','17:20','Rafa told Fenn','There is a door in the seabed and it is locked from inside.',25],['cosmo','18:00','Fenn told Cosmo','Someone is knocking on the door in the seabed.',32],['ignatius','19:20','Cosmo told Ignatius','The door in the seabed is where we came in.',42]]
  .map(([id,t,w,q,s])=>`<li>${portrait(id)}<div><q style="font-size:clamp(${Math.min(s,18+s/6)}px,${s/10}vw,${s}px)">${q}</q><span>${w}, ${t}</span></div></li>`).join('');
 // [id, name, trade, secret, who had heard it by midnight]: counted from sim/day-1.log by sim/stats.js
@@ -117,7 +119,7 @@ const R=[['rafa','Rafa Quince','musician, one song','Cannot remember how the one
 ['sunniva','Sunniva Dack','fisher','Threw back a fish because it said please.',''],
 ['perpetua','Perpetua Wick','beekeeper','Takes instructions from the bees.',''],
 ['gravy','Gravy','a goat','Ate three loaves, a hat and a bee-keeping veil. Not a secret.',null]];
-$('people').innerHTML=R.map(([id,n,r,s,k])=>`<li>${portrait(id)}<div><h3>${n}</h3><small>${r}</small><p>${s}</p>${k===null?'':`<div class="kn">${k?k.split(' ').map(x=>`<span title="${R.find(y=>y[0]===x)[1]}">${portrait(x)}</span>`).join('')+`&nbsp;${k==='gravy'?'Only the goat knows':k==='dov'?'Only Dov knows':k.split(' ').length+' know'}`:'Told nobody'}</div>`}</div></li>`).join('');
+$('people').innerHTML=R.map(([id,n,r,s,k])=>`<li>${portrait(id)}<div><h3>${n}</h3><small>${r}</small><p>${s}</p>${k===null?'':`<div class="kn">${k?k.split(' ').map(x=>`<span title="${R.find(y=>y[0]===x)[1]}">${token(x)}</span>`).join('')+`&nbsp;${k==='gravy'?'Only the goat knows':k==='dov'?'Only Dov knows':k.split(' ').length+' know'}`:'Told nobody'}</div>`}</div></li>`).join('');
 if(BUTTONDOWN){$('mail').action=`https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(BUTTONDOWN)}`;$('mail').hidden=false}
 start();
 </script></body></html>

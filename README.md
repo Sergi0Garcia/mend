@@ -22,6 +22,10 @@ Every five simulated minutes, residents choose where to go by weighing hunger, t
 
 No language model runs in the loop. Claude, an AI model, invented the residents, wrote the code and the lines it can use, and wrote the newspaper from the finished log.
 
+## Pictures
+
+The island is a 3D render made in Blender (`art/island.py`). The portraits are AI-generated with Z-Image Turbo (`art/portraits.py`). Nobody in them is a real person.
+
 ## Get new issues
 
 Press Watch, then Custom, then Releases. Or use the [RSS feed](https://sergi0garcia.github.io/mend/feed.xml).
